@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agencia Marketing</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter', sans-serif;
+}
+
+body{
+  background:#0d0d0d;
+  color:#fff;
+  line-height:1.6;
+}
+
+/* NAV */
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 60px;
+  position:fixed;
+  width:100%;
+  background:rgba(0,0,0,0.5);
+  backdrop-filter:blur(10px);
+}
+
+nav a{
+  color:#fff;
+  text-decoration:none;
+  margin-left:20px;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:0 20px;
+}
+
+.hero h1{
+  font-size:3rem;
+  max-width:800px;
+}
+
+.hero p{
+  margin:20px 0;
+  color:#aaa;
+}
+
+.btn{
+  background:#ff4d00;
+  padding:15px 30px;
+  border:none;
+  color:#fff;
+  cursor:pointer;
+  border-radius:5px;
+}
+
+/* SECTION */
+section{
+  padding:100px 60px;
+}
+
+.section-title{
+  font-size:2rem;
+  margin-bottom:40px;
+}
+
+/* SERVICES */
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:#1a1a1a;
+  padding:30px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+/* PROCESS */
+.process{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+/* CTA */
+.cta{
+  text-align:center;
+  background:#111;
+}
+
+footer{
+  padding:40px;
+  text-align:center;
+  color:#777;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div><strong>TuAgencia</strong></div>
+  <div>
+    <a href="#">Servicios</a>
+    <a href="#">Proceso</a>
+    <a href="#">Contacto</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Convertimos tu presencia digital en clientes reales</h1>
+  <p>Redes sociales, publicidad, SEO y diseño web enfocados en resultados</p>
+  <button class="btn">Auditoría gratuita</button>
+</section>
+
+<!-- SOCIAL PROOF -->
+<section>
+  <h2 class="section-title">Resultados reales</h2>
+  <div class="services">
+    <div class="card">+30 leads en 2 semanas</div>
+    <div class="card">+45% conversión web</div>
+    <div class="card">+20 clientes nuevos en 10 días</div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section>
+  <h2 class="section-title">Servicios</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Gestión de redes</h3>
+      <p>Contenido estratégico que atrae y convierte.</p>
+    </div>
+
+    <div class="card">
+      <h3>Publicidad (SEM)</h3>
+      <p>Campañas optimizadas para generar ventas.</p>
+    </div>
+
+    <div class="card">
+      <h3>SEO & SEO Local</h3>
+      <p>Posicionamos tu negocio donde tus clientes te buscan.</p>
+    </div>
+
+    <div class="card">
+      <h3>Diseño Web</h3>
+      <p>Webs pensadas para convertir visitas en clientes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section>
+  <h2 class="section-title">Nuestro proceso</h2>
+  <div class="process">
+    <div class="card">1. Análisis</div>
+    <div class="card">2. Estrategia</div>
+    <div class="card">3. Implementación</div>
+    <div class="card">4. Optimización</div>
+  </div>
+</section>
+
+<!-- DIFERENCIACION -->
+<section>
+  <h2 class="section-title">No hacemos marketing, generamos clientes</h2>
+  <p>
+    La mayoría de agencias se enfocan en métricas vacías.  
+    Nosotros nos enfocamos en resultados reales: leads, ventas y crecimiento.
+  </p>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta">
+  <h2>Si tu negocio no está creciendo online, estás perdiendo dinero</h2>
+  <br>
+  <button class="btn">Solicita tu auditoría gratuita</button>
+</section>
+
+<footer>
+  © 2026 Tu Agencia Marketing
+</footer>
+
+</body>
+</html>
